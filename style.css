@@ -1,0 +1,140 @@
+body{
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #d8dcc2;
+}
+
+html, body{
+    height: 100%;
+    margin: o;
+}
+
+.pagina{
+    flex: 1;
+}
+
+header{
+    background-color: #d8dcc2;
+    color: #222;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1{
+    margin-bottom: 20px;
+    color: #1f1f11;
+    font-size: 55px;
+    font-weight: 500;
+}
+
+.busqueda{
+    width: 500px;
+    border: 1px solid #999;
+    border-radius: 25px;
+    padding: 10px;
+}
+
+nav{
+    margin-top: 10px;
+}
+
+nav a{
+    color: black;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    border-bottom: 2px solid black;
+    font-size: 18px;
+}
+
+nav a:hover{
+    color: blue;
+}
+
+.img-principal{
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    width: 50%;
+    border-radius: 20px;
+    display: block;
+    margin: auto;
+}
+
+.card{
+    border-radius: 15px;
+    width: 80%;
+    border: none;
+    margin: 20px auto;
+    max-width: 850px;
+    padding: 25px;
+    box-shadow: o 2px 6px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+.card p{
+    line-height: 1.6;
+    font-size: 16px;
+    color: black;
+}
+
+.card h2{
+    color: #222;
+    margin-bottom: 10px;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+footer{
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 5px;
+    margin-top: 20px;
+}
+
+.superior{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.logo{
+    width: 70px;
+    border-radius: 10px;
+}
+
+.usuario{
+    width: 50px;
+    border-radius: 10px;
+}
+
+body{
+    margin: o;
+    font-family: Arial, sans-serif;
+}
+
+header{
+    text-align: center;
+}
+
+.redes{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.redes img{
+    width: 30px;
+    height: 30px;
+    margin: o 5px;
+}
